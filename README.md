@@ -1,9 +1,9 @@
 ## 👋你好!
-我是陳泓毓，全端工程師💻、敏捷式管理教練（PSM、PSPO）、滑雪教練、作曲家。
+我是陳泓毓，全端工程師💻、敏捷式管理教練（PSM、PSPO）、滑雪教練、作曲家。   
 
-正在學習成爲一名 Forward Deployed Engineer ！  
 [![個人官網](https://img.shields.io/badge/個人官網-181717?style=for-the-badge&logo=githubpages&logoColor=white)](https://hyc.eshachem.com)
 
+正在學習成爲一名 Forward Deployed Engineer ！ 
 你可以點擊以下頁面了解我的經歷(￣∇￣)：
 
 [![關於我](https://img.shields.io/badge/關於我-181717?style=for-the-badge&logo=githubpages&logoColor=white)](https://hychen.space)
