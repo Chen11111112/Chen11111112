@@ -1,5 +1,5 @@
 ## 👋你好!
-我是陳泓毓，全端工程師💻、敏捷式管理教練（PSM、PSPO）、滑雪教練、作曲家。   
+我是陳泓毓，全端工程師💻、敏捷式管理教練（PSM、PSPO）、講師、滑雪教練、作曲家。   
 
 [![個人官網](https://img.shields.io/badge/個人官網-181717?style=for-the-badge&logo=githubpages&logoColor=white)](https://hyc.eshachem.com)
 
