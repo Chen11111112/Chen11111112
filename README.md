@@ -1,15 +1,8 @@
 ## 👋你好!
-我是陳泓毓，全端工程師💻，精通**Next.js**等網頁系統開發技術。  
+我是陳泓毓，全端工程師💻、敏捷式管理教練（PSM、PSPO）、滑雪教練、作曲家。
 
-我也擁有**Scrum Master**證照🪪並在國立臺北商業大學-商業智慧研究中心擔任**敏捷式管理教練**。  
+正在學習成爲一名 Forward Deployed Engineer ！
 [![個人官網](https://img.shields.io/badge/個人官網-181717?style=for-the-badge&logo=githubpages&logoColor=white)](https://hyc.eshachem.com)
-![](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-
----
-## 🏆自學與獲獎經歷
-我透過網路自學競賽程式與C++，取得以下佳績:
-* 🥇2026 全國大專Python數據分析菁英挑戰賽暨高中程式設計競賽 – 高中組第一名
-* 🥉2025 十校技職聯盟資安與程式設計競賽 – 競賽組第三名
 
 你可以點擊以下頁面了解我的經歷(￣∇￣)：
 
