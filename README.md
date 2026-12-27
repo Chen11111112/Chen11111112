@@ -3,10 +3,12 @@
 
 [![個人官網](https://img.shields.io/badge/個人官網-181717?style=for-the-badge&logo=githubpages&logoColor=white)](https://hyc.eshachem.com)
 
-正在學習成爲一名 Forward Deployed Engineer ！   
 你可以點擊以下頁面了解我的經歷(￣∇￣)：
 
 [![關於我](https://img.shields.io/badge/關於我-181717?style=for-the-badge&logo=githubpages&logoColor=white)](https://hychen.space)
+
+
+正在學習成爲一名 Forward Deployed Engineer ！   
 
 ---
 ## 🛠️ 技能專長與專業領域
